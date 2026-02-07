@@ -1,16 +1,16 @@
-# uargs
+# args-kingdom
 
 > Clean CLI framework with full yargs features, but lighter
 
-[![npm version](https://img.shields.io/npm/v/uargs.svg)](https://www.npmjs.com/package/uargs)
-[![npm downloads](https://img.shields.io/npm/dm/uargs.svg)](https://www.npmjs.com/package/uargs)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/uargs)](https://bundlephobia.com/package/uargs)
+[![npm version](https://img.shields.io/npm/v/args-kingdom.svg)](https://www.npmjs.com/package/args-kingdom)
+[![npm downloads](https://img.shields.io/npm/dm/args-kingdom.svg)](https://www.npmjs.com/package/args-kingdom)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/args-kingdom)](https://bundlephobia.com/package/args-kingdom)
 
 A modern, TypeScript-first CLI framework. All the power of yargs, but cleaner and lighter.
 
-## Why uargs?
+## Why args-kingdom?
 
-| Feature | uargs | yargs | commander |
+| Feature | args-kingdom | yargs | commander |
 |---------|-------|-------|-----------|
 | Bundle size | ~16 KB | 231 KB | 208 KB |
 | TypeScript-first | Yes | Partial | Partial |
@@ -19,7 +19,7 @@ A modern, TypeScript-first CLI framework. All the power of yargs, but cleaner an
 
 ### Full Feature Parity with yargs
 
-| Feature | uargs | yargs |
+| Feature | args-kingdom | yargs |
 |---------|-------|-------|
 | Subcommands | Yes | Yes |
 | Positional args `<required>` `[optional]` | Yes | Yes |
@@ -46,13 +46,13 @@ A modern, TypeScript-first CLI framework. All the power of yargs, but cleaner an
 ## Install
 
 ```bash
-npm install uargs
+npm install args-kingdom
 ```
 
 ## Quick Start
 
 ```typescript
-import { cli } from 'uargs';
+import { cli } from 'args-kingdom';
 
 cli('myapp', '1.0.0')
   .env('MYAPP')  // Load MYAPP_PORT from env
@@ -81,7 +81,7 @@ Server on 0.0.0.0:8080 (verbosity: 0)
 ### Creating a CLI
 
 ```typescript
-import { cli } from 'uargs';
+import { cli } from 'args-kingdom';
 
 const app = cli('myapp', '1.0.0');
 ```
@@ -332,7 +332,7 @@ For more info, visit https://example.com
 For scripts that don't need commands:
 
 ```typescript
-import { parse } from 'uargs';
+import { parse } from 'args-kingdom';
 
 const args = parse({
   port: { type: 'number', default: 3000 },
@@ -348,10 +348,10 @@ args.files   // ['a.txt', 'b.txt']
 
 ## Comparison with yargs
 
-### uargs
+### args-kingdom
 
 ```typescript
-import { cli } from 'uargs';
+import { cli } from 'args-kingdom';
 
 cli('myapp', '1.0.0')
   .env('MYAPP')

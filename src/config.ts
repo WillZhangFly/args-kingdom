@@ -1,5 +1,5 @@
 /**
- * Environment and config file loading for uargs CLI framework
+ * Environment and config file loading for args-kingdom CLI framework
  */
 
 import type { ParsedOption } from './types.js';

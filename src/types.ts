@@ -1,5 +1,5 @@
 /**
- * Type definitions for uargs CLI framework
+ * Type definitions for args-kingdom CLI framework
  */
 
 export type OptionType = 'string' | 'number' | 'boolean' | 'array' | 'count';

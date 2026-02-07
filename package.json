@@ -1,6 +1,6 @@
 {
-  "name": "uargs",
-  "version": "1.0.0",
+  "name": "args-kingdom",
+  "version": "1.0.1",
   "description": "Clean CLI framework with commands, help, and validation - a better yargs",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -46,11 +46,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/willzhangfly/uargs.git"
+    "url": "git+https://github.com/willzhangfly/args-kingdom.git"
   },
-  "homepage": "https://github.com/willzhangfly/uargs#readme",
+  "homepage": "https://github.com/willzhangfly/args-kingdom#readme",
   "bugs": {
-    "url": "https://github.com/willzhangfly/uargs/issues"
+    "url": "https://github.com/willzhangfly/args-kingdom/issues"
   },
   "funding": [
     {

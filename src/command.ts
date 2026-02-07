@@ -1,5 +1,5 @@
 /**
- * Command builder for uargs CLI framework
+ * Command builder for args-kingdom CLI framework
  */
 
 import type {

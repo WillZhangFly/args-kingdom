@@ -1,5 +1,5 @@
 /**
- * uargs - Clean CLI framework with full features
+ * args-kingdom - Clean CLI framework with full features
  * A better, lighter yargs alternative
  *
  * @packageDocumentation
@@ -31,7 +31,7 @@ import type { OptionConfig, OptionType, ParsedOption, InferType } from './types.
  *
  * @example
  * ```ts
- * import { cli } from 'uargs';
+ * import { cli } from 'args-kingdom';
  *
  * cli('myapp', '1.0.0')
  *   .env('MYAPP')
@@ -52,7 +52,7 @@ export function cli(name: string, version?: string): Command {
  *
  * @example
  * ```ts
- * import { parse } from 'uargs';
+ * import { parse } from 'args-kingdom';
  *
  * const args = parse({
  *   port: { type: 'number', default: 3000 },
