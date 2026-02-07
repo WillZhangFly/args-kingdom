@@ -1,16 +1,16 @@
-# xargs
+# uargs
 
 > Clean CLI framework with full yargs features, but lighter
 
-[![npm version](https://img.shields.io/npm/v/xargs.svg)](https://www.npmjs.com/package/xargs)
-[![npm downloads](https://img.shields.io/npm/dm/xargs.svg)](https://www.npmjs.com/package/xargs)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/xargs)](https://bundlephobia.com/package/xargs)
+[![npm version](https://img.shields.io/npm/v/uargs.svg)](https://www.npmjs.com/package/uargs)
+[![npm downloads](https://img.shields.io/npm/dm/uargs.svg)](https://www.npmjs.com/package/uargs)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/uargs)](https://bundlephobia.com/package/uargs)
 
 A modern, TypeScript-first CLI framework. All the power of yargs, but cleaner and lighter.
 
-## Why xargs?
+## Why uargs?
 
-| Feature | xargs | yargs | commander |
+| Feature | uargs | yargs | commander |
 |---------|-------|-------|-----------|
 | Bundle size | ~16 KB | 231 KB | 208 KB |
 | TypeScript-first | Yes | Partial | Partial |
@@ -19,7 +19,7 @@ A modern, TypeScript-first CLI framework. All the power of yargs, but cleaner an
 
 ### Full Feature Parity with yargs
 
-| Feature | xargs | yargs |
+| Feature | uargs | yargs |
 |---------|-------|-------|
 | Subcommands | Yes | Yes |
 | Positional args `<required>` `[optional]` | Yes | Yes |
@@ -46,13 +46,13 @@ A modern, TypeScript-first CLI framework. All the power of yargs, but cleaner an
 ## Install
 
 ```bash
-npm install xargs
+npm install uargs
 ```
 
 ## Quick Start
 
 ```typescript
-import { cli } from 'xargs';
+import { cli } from 'uargs';
 
 cli('myapp', '1.0.0')
   .env('MYAPP')  // Load MYAPP_PORT from env
@@ -81,7 +81,7 @@ Server on 0.0.0.0:8080 (verbosity: 0)
 ### Creating a CLI
 
 ```typescript
-import { cli } from 'xargs';
+import { cli } from 'uargs';
 
 const app = cli('myapp', '1.0.0');
 ```
@@ -332,7 +332,7 @@ For more info, visit https://example.com
 For scripts that don't need commands:
 
 ```typescript
-import { parse } from 'xargs';
+import { parse } from 'uargs';
 
 const args = parse({
   port: { type: 'number', default: 3000 },
@@ -348,10 +348,10 @@ args.files   // ['a.txt', 'b.txt']
 
 ## Comparison with yargs
 
-### xargs
+### uargs
 
 ```typescript
-import { cli } from 'xargs';
+import { cli } from 'uargs';
 
 cli('myapp', '1.0.0')
   .env('MYAPP')

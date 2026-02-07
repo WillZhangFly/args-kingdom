@@ -1,5 +1,5 @@
 /**
- * Type definitions for xargs CLI framework
+ * Type definitions for uargs CLI framework
  */
 
 export type OptionType = 'string' | 'number' | 'boolean' | 'array' | 'count';

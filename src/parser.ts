@@ -1,5 +1,5 @@
 /**
- * Argument parser for xargs CLI framework
+ * Argument parser for uargs CLI framework
  */
 
 import type { ParsedOption, ParsedPositional } from './types.js';

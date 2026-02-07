@@ -1,5 +1,5 @@
 /**
- * Help generator for xargs CLI framework
+ * Help generator for uargs CLI framework
  */
 
 import type { CommandConfig, ParsedOption } from './types.js';

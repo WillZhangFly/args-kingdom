@@ -1,5 +1,5 @@
 {
-  "name": "xargs",
+  "name": "uargs",
   "version": "1.0.0",
   "description": "Clean CLI framework with commands, help, and validation - a better yargs",
   "type": "module",
@@ -46,11 +46,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/willzhangfly/xargs.git"
+    "url": "git+https://github.com/willzhangfly/uargs.git"
   },
-  "homepage": "https://github.com/willzhangfly/xargs#readme",
+  "homepage": "https://github.com/willzhangfly/uargs#readme",
   "bugs": {
-    "url": "https://github.com/willzhangfly/xargs/issues"
+    "url": "https://github.com/willzhangfly/uargs/issues"
   },
   "funding": [
     {

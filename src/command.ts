@@ -1,5 +1,5 @@
 /**
- * Command builder for xargs CLI framework
+ * Command builder for uargs CLI framework
  */
 
 import type {
